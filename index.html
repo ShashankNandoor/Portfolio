@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shashank Eshwaraj Nandoor – Information Science student from Mysuru, Karnataka. I like to solve real world problems." />
+  <meta name="keywords" content="Shashank Nandoor, portfolio, developer, IoT, web, Arduino, Python" />
+  <meta name="author" content="Shashank Eshwaraj Nandoor" />
+  <title>Shashank Eshwaraj Nandoor | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NOISE OVERLAY ===== -->
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <!-- ===== CUSTOM CURSOR ===== -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" id="navLogo" aria-label="Home">
+        <span class="logo-bracket">[</span>SEN<span class="logo-bracket">]</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#about" class="nav-link" id="navAbout">about</a></li>
+        <li><a href="#education" class="nav-link" id="navEducation">education</a></li>
+        <li><a href="#skills" class="nav-link" id="navSkills">skills</a></li>
+        <li><a href="#projects" class="nav-link" id="navProjects">projects</a></li>
+        <li><a href="#contact" class="nav-link" id="navContact">contact</a></li>
+        <li>
+          <a href="resume.pdf" class="nav-resume-btn" id="navResume" download aria-label="Download Resume">
+            <span class="btn-icon">↓</span> resume
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero" aria-label="Hero section">
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div class="hero-content">
+      <div class="hero-tag reveal-fade" id="heroTag">
+        <span class="terminal-prompt">~/portfolio $</span>
+        <span class="typing-text" id="typingText"></span>
+        <span class="cursor-blink" aria-hidden="true">_</span>
+      </div>
+      <h1 class="hero-name reveal-up" id="heroName">
+        Shashank<br /><span class="hero-name-accent">Eshwaraj Nandoor</span>
+      </h1>
+      <p class="hero-tagline reveal-up delay-1" id="heroTagline">"I like to solve real world problems"</p>
+      <div class="hero-meta reveal-up delay-2" id="heroMeta">
+        <span class="meta-pill" id="heroPillRole">
+          <span class="pill-dot"></span> Student @ VVCE Mysuru
+        </span>
+        <span class="meta-pill" id="heroPillLocation">
+          <span class="pill-dot"></span> Mysuru, Karnataka
+        </span>
+      </div>
+      <div class="hero-cta reveal-up delay-3" id="heroCta">
+        <a href="#projects" class="btn-primary" id="heroCtaProjects">View Projects</a>
+        <a href="#contact" class="btn-ghost" id="heroCtaContact">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="code-block" id="heroCodeBlock">
+        <div class="code-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="code-filename">portfolio.js</span>
+        </div>
+        <pre class="code-body"><code><span class="c-keyword">const</span> <span class="c-var">developer</span> <span class="c-op">=</span> {
+  <span class="c-key">name</span><span class="c-op">:</span> <span class="c-str">"Shashank Nandoor"</span>,
+  <span class="c-key">role</span><span class="c-op">:</span> <span class="c-str">"Student"</span>,
+  <span class="c-key">location</span><span class="c-op">:</span> <span class="c-str">"Mysuru, KA"</span>,
+  <span class="c-key">gpa</span><span class="c-op">:</span> <span class="c-num">8.7</span>,
+  <span class="c-key">passion</span><span class="c-op">:</span> <span class="c-str">"Solving real problems"</span>,
+  <span class="c-key">skills</span><span class="c-op">:</span> [
+    <span class="c-str">"C"</span>, <span class="c-str">"Java"</span>, <span class="c-str">"Python"</span>,
+    <span class="c-str">"HTML/CSS"</span>, <span class="c-str">"Arduino"</span>
+  ],
+};</code></pre>
+      </div>
+    </div>
+    <div class="scroll-indicator" id="scrollIndicator" aria-label="Scroll down">
+      <span class="scroll-label">scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section" id="about" aria-labelledby="aboutHeading">
+    <div class="container">
+      <div class="section-label reveal-fade">
+        <span class="terminal-prompt">~/ $</span> about_me
+      </div>
+      <h2 class="section-title reveal-up" id="aboutHeading">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text reveal-up delay-1">
+          <p>
+            Hey! I'm <strong>Shashank Eshwaraj Nandoor</strong>, a first-year B.E. student in 
+            <strong>Information Science</strong> at VidyaVardhaka College of Engineering, Mysuru.
+          </p>
+          <p>
+            I'm passionate about building things that matter — from crafting visually appealing 
+            web experiences to engineering real-time IoT safety systems. I believe the best code 
+            is the kind that solves a real problem.
+          </p>
+          <p>
+            Currently exploring the intersection of software and hardware, and always on the 
+            lookout for the next challenge to tackle.
+          </p>
+        </div>
+        <div class="about-stats reveal-up delay-2">
+          <div class="stat-card" id="statGpa">
+            <span class="stat-value">8.7</span>
+            <span class="stat-label">Current GPA</span>
+          </div>
+          <div class="stat-card" id="statProjects">
+            <span class="stat-value">2</span>
+            <span class="stat-label">Projects Built</span>
+          </div>
+          <div class="stat-card" id="statYear">
+            <span class="stat-value">2024</span>
+            <span class="stat-label">Batch Year</span>
+          </div>
+          <div class="stat-card" id="statDomain">
+            <span class="stat-value">IoT+Web</span>
+            <span class="stat-label">Domains</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section class="section section-alt" id="education" aria-labelledby="educationHeading">
+    <div class="container">
+      <div class="section-label reveal-fade">
+        <span class="terminal-prompt">~/ $</span> education
+      </div>
+      <h2 class="section-title reveal-up" id="educationHeading">Education</h2>
+      <div class="timeline">
+        <div class="timeline-item reveal-up delay-1" id="eduVvce">
+          <div class="timeline-connector">
+            <div class="timeline-dot"></div>
+            <div class="timeline-line"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-badge">Current</div>
+            <h3 class="timeline-degree">B.E. – Information Science</h3>
+            <p class="timeline-institute">VidyaVardhaka College of Engineering</p>
+            <p class="timeline-location">Mysuru, Karnataka</p>
+            <div class="timeline-meta">
+              <span class="timeline-year">2024 – 2028</span>
+              <span class="timeline-gpa">GPA: <strong>8.7</strong></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="section" id="skills" aria-labelledby="skillsHeading">
+    <div class="container">
+      <div class="section-label reveal-fade">
+        <span class="terminal-prompt">~/ $</span> ls skills/
+      </div>
+      <h2 class="section-title reveal-up" id="skillsHeading">Skills</h2>
+      <div class="skills-grid">
+
+        <div class="skill-category reveal-up delay-1" id="skillCatProgramming">
+          <div class="skill-category-header">
+            <span class="skill-icon">{'>'}_</span>
+            <h3>Programming</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" id="skillC">C</span>
+            <span class="skill-tag" id="skillJava">Java</span>
+            <span class="skill-tag" id="skillPython">Python</span>
+            <span class="skill-tag" id="skillHtml">HTML</span>
+            <span class="skill-tag" id="skillCss">CSS</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up delay-2" id="skillCatDb">
+          <div class="skill-category-header">
+            <span class="skill-icon">🗄</span>
+            <h3>Databases</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" id="skillSql">SQL Plus</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up delay-3" id="skillCatTools">
+          <div class="skill-category-header">
+            <span class="skill-icon">⚙</span>
+            <h3>Tools</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" id="skillGithub">GitHub</span>
+            <span class="skill-tag" id="skillVscode">VS Code</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up delay-1" id="skillCatIot">
+          <div class="skill-category-header">
+            <span class="skill-icon">📡</span>
+            <h3>IoT / Hardware</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" id="skillArduino">Arduino</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal-up delay-2" id="skillCatSoft">
+          <div class="skill-category-header">
+            <span class="skill-icon">🤝</span>
+            <h3>Soft Skills</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" id="skillTeam">Teamwork</span>
+            <span class="skill-tag" id="skillProblem">Problem Solving</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section section-alt" id="projects" aria-labelledby="projectsHeading">
+    <div class="container">
+      <div class="section-label reveal-fade">
+        <span class="terminal-prompt">~/ $</span> ls projects/
+      </div>
+      <h2 class="section-title reveal-up" id="projectsHeading">Projects</h2>
+      <div class="projects-grid">
+
+        <!-- Wonderlust -->
+        <article class="project-card reveal-up delay-1" id="projectWonderlust">
+          <div class="project-card-inner">
+            <div class="project-number">01</div>
+            <div class="project-tags">
+              <span class="proj-tag">Web</span>
+              <span class="proj-tag">HTML</span>
+              <span class="proj-tag">CSS</span>
+            </div>
+            <h3 class="project-title">Wonderlust</h3>
+            <p class="project-one-liner">A tourism focused website to promote travel destinations</p>
+            <p class="project-desc">
+              A visually appealing tourism website built using HTML and CSS, designed to showcase 
+              and promote travel destinations in an engaging way.
+            </p>
+            <div class="project-footer">
+              <span class="project-status completed">● Completed</span>
+              <div class="project-links">
+                <span class="proj-link-disabled" title="No GitHub available">GitHub</span>
+                <span class="proj-link-disabled" title="No demo available">Demo</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- UltraZonic -->
+        <article class="project-card reveal-up delay-2" id="projectUltrazonic">
+          <div class="project-card-inner">
+            <div class="project-number">02</div>
+            <div class="project-tags">
+              <span class="proj-tag">IoT</span>
+              <span class="proj-tag">Safety</span>
+              <span class="proj-tag">Arduino</span>
+            </div>
+            <h3 class="project-title">UltraZonic</h3>
+            <p class="project-one-liner">Sensor-based collision alert system for real-time vehicle safety</p>
+            <p class="project-desc">
+              An Arduino-based safety system using an ultrasonic sensor to detect nearby vehicles 
+              and a potentiometer to simulate speed input. Calculates safe braking distance in 
+              real time and triggers an alert if another vehicle is dangerously close.
+            </p>
+            <div class="project-footer">
+              <span class="project-status completed">● Completed</span>
+              <div class="project-links">
+                <span class="proj-link-disabled" title="No GitHub available">GitHub</span>
+                <span class="proj-link-disabled" title="No demo available">Demo</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section" id="contact" aria-labelledby="contactHeading">
+    <div class="container">
+      <div class="section-label reveal-fade">
+        <span class="terminal-prompt">~/ $</span> contact --send
+      </div>
+      <h2 class="section-title reveal-up" id="contactHeading">Get In Touch</h2>
+      <p class="section-subtitle reveal-up delay-1">
+        Whether it's a project idea, collaboration, or just a hello — my inbox is open.
+      </p>
+
+      <div class="contact-grid">
+        <!-- Links -->
+        <div class="contact-links reveal-up delay-1" id="contactLinks">
+          <a href="mailto:nandoorshashank@gmail.com" class="contact-link-card" id="contactEmail" aria-label="Email Shashank">
+            <span class="contact-link-icon">✉</span>
+            <div>
+              <span class="contact-link-label">Email</span>
+              <span class="contact-link-value">nandoorshashank@gmail.com</span>
+            </div>
+          </a>
+          <a href="https://linkedin.com/in/ShashankEshwarajNandoor" class="contact-link-card" id="contactLinkedin" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+            <span class="contact-link-icon">in</span>
+            <div>
+              <span class="contact-link-label">LinkedIn</span>
+              <span class="contact-link-value">ShashankEshwarajNandoor</span>
+            </div>
+          </a>
+          <a href="https://github.com/ShashankNandoor" class="contact-link-card" id="contactGithub" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+            <span class="contact-link-icon">gh</span>
+            <div>
+              <span class="contact-link-label">GitHub</span>
+              <span class="contact-link-value">ShashankNandoor</span>
+            </div>
+          </a>
+          <a href="resume.pdf" class="contact-link-card contact-resume-card" id="contactResume" download aria-label="Download Resume">
+            <span class="contact-link-icon">↓</span>
+            <div>
+              <span class="contact-link-label">Resume</span>
+              <span class="contact-link-value">Download PDF</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Contact Form -->
+        <form class="contact-form reveal-up delay-2" id="contactForm" novalidate aria-label="Contact form">
+          <div class="form-group" id="formGroupName">
+            <label class="form-label" for="formName">// name</label>
+            <input
+              type="text"
+              id="formName"
+              name="name"
+              class="form-input"
+              placeholder="Your name"
+              autocomplete="name"
+              required
+              aria-required="true"
+            />
+            <span class="form-error" id="nameError" role="alert"></span>
+          </div>
+          <div class="form-group" id="formGroupEmail">
+            <label class="form-label" for="formEmail">// email</label>
+            <input
+              type="email"
+              id="formEmail"
+              name="email"
+              class="form-input"
+              placeholder="your@email.com"
+              autocomplete="email"
+              required
+              aria-required="true"
+            />
+            <span class="form-error" id="emailError" role="alert"></span>
+          </div>
+          <div class="form-group" id="formGroupMsg">
+            <label class="form-label" for="formMessage">// message</label>
+            <textarea
+              id="formMessage"
+              name="message"
+              class="form-input form-textarea"
+              placeholder="What's on your mind?"
+              rows="5"
+              required
+              aria-required="true"
+            ></textarea>
+            <span class="form-error" id="messageError" role="alert"></span>
+          </div>
+          <button type="submit" class="btn-primary form-submit" id="formSubmit">
+            <span class="btn-text">send_message()</span>
+            <span class="btn-loader" id="btnLoader" aria-hidden="true"></span>
+          </button>
+          <div class="form-success" id="formSuccess" role="status" aria-live="polite" aria-hidden="true">
+            ✓ Message sent! I'll get back to you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <p class="footer-text">
+          <span class="terminal-prompt">$</span>
+          Designed &amp; built by <strong>Shashank Eshwaraj Nandoor</strong> · 2025
+        </p>
+        <p class="footer-sub">Made with ♥ and a lot of caffeine</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
